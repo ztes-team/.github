@@ -53,6 +53,8 @@ reference in APA and BibTeX. Please cite the paper together with the software ve
 
 ## Authors of the software
 
+- Milan Škarić, Enon Solutions, Belgrade
+- Aleksandar Ivanović, Enon Solutions, Belgrade
 - Miloš Radenković, School of Computing, Union University, Belgrade, [ORCID 0000-0002-1708-9799](https://orcid.org/0000-0002-1708-9799)
 - Sergei Prokhorov, S.I. Vavilov Institute for the History of Science and Technology, Russian Academy of Sciences, Moscow, [ORCID 0000-0002-1874-8602](https://orcid.org/0000-0002-1874-8602)
 - Aleksandra Labus, University of Belgrade, Faculty of Organizational Sciences, [ORCID 0000-0002-7716-5845](https://orcid.org/0000-0002-7716-5845)
