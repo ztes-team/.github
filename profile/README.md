@@ -1,0 +1,61 @@
+# ZTES Team
+
+Open software and evidence for the **OEE calculus**, a model of execution for evolutive systems and
+adaptive agents. In every run, an ontology proposes each step, a criterion admits it, and the step
+is appended to a single record. Any result can therefore be replayed and checked.
+
+## Repositories
+
+| Repository | What it holds | Archive |
+|---|---|---|
+| [**ZTES Minimal**](https://github.com/ztes-team/ztes-minimal) | The Zero Tier Execution Substrate. It executes OEE systems, records every admitted event and replays the record to verify it. Supports governed rule changes at run time and concurrent and distributed execution (Redis). | [10.5281/zenodo.24416119](https://doi.org/10.5281/zenodo.24416119) |
+| [**OEE Heuristic Agents**](https://github.com/ztes-team/oee-heuristic-agents) | Adaptive and cooperative heuristic search on ZTES: VNS on the travelling salesman problem, time windows, SAT with clause learning and symmetry. Prespecified experiments with deterministic replay and counterfactual tests of individual decisions. | [10.5281/zenodo.24416246](https://doi.org/10.5281/zenodo.24416246) |
+
+## Try it
+
+Python 3.12 or later.
+
+```bash
+git clone https://github.com/ztes-team/ztes-minimal.git
+cd ztes-minimal
+pip install -r requirements.txt
+python -m ztes run examples/sqrt2        # execute, show the record, replay it
+```
+
+```bash
+git clone https://github.com/ztes-team/oee-heuristic-agents.git
+cd oee-heuristic-agents
+pip install -r requirements.txt
+python -m ztes run examples/vns                                 # cooperative VNS on fri26
+python -B examples/tsp-replay/show_decision.py RR-1-2000 1851   # one decision, four counterfactual worlds
+```
+
+## Papers
+
+- Škarić, M.; Ivanović, A.; Radenković, M.; Prokhorov, S.; Labus, A.; Radenković, B.
+  *A Calculus of Execution for Interacting Binary Relations*. Preprint, Zenodo, 2026.
+  [10.5281/zenodo.20474341](https://doi.org/10.5281/zenodo.20474341)
+- Radenković, M.; Prokhorov, S.; Labus, A.; Radenković, B.
+  *Observable, Governable, Cooperative: A Taxonomy of Heuristic Knowledge in the OEE Calculus*.
+  Preprint, Zenodo, 2026. [10.5281/zenodo.25294588](https://doi.org/10.5281/zenodo.25294588)
+- Ivanović, A.; Radenković, M.; Prokhorov, S.; Labus, A.; Radenković, B.
+  Zero Tier Execution Substrate for Evolutionary Software Systems. *Systems* 2026, 14, 547.
+  [10.3390/systems14050547](https://doi.org/10.3390/systems14050547)
+- Radenković, M.; Radosavljević, N.; Labus, A.; Prokhorov, S.; Radenković, B.
+  Evolutive consensus for agentic AI: OEE incompleteness of external guardrails and the execution
+  calculus for safe evolutive agents. *Facta Universitatis, Series: Electronics and Energetics*
+  2026, 39(4), 723–765. [10.2298/FUEE2604723R](https://doi.org/10.2298/FUEE2604723R)
+
+## Citing
+
+Each repository has a `CITATION.cff` file; GitHub's **Cite this repository** button gives the
+reference in APA and BibTeX. Please cite the paper together with the software version you used.
+
+## Authors of the software
+
+- Miloš Radenković, School of Computing, Union University, Belgrade, [ORCID 0000-0002-1708-9799](https://orcid.org/0000-0002-1708-9799)
+- Sergei Prokhorov, S.I. Vavilov Institute for the History of Science and Technology, Russian Academy of Sciences, Moscow, [ORCID 0000-0002-1874-8602](https://orcid.org/0000-0002-1874-8602)
+- Aleksandra Labus, University of Belgrade, Faculty of Organizational Sciences, [ORCID 0000-0002-7716-5845](https://orcid.org/0000-0002-7716-5845)
+- Božidar Radenković, University of Belgrade, Faculty of Organizational Sciences, [ORCID 0000-0003-2111-7788](https://orcid.org/0000-0003-2111-7788)
+
+Code is released under the MIT license; records, results and documentation under CC BY 4.0.
