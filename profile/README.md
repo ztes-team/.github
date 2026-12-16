@@ -44,7 +44,7 @@ python -B examples/tsp-replay/show_decision.py RR-1-2000 1851   # one decision, 
 - Radenković, M.; Radosavljević, N.; Labus, A.; Prokhorov, S.; Radenković, B.
   Evolutive consensus for agentic AI: OEE incompleteness of external guardrails and the execution
   calculus for safe evolutive agents. *Facta Universitatis, Series: Electronics and Energetics*
-  2026, 39(4), 723–765. [10.2298/FUEE2604723R](https://doi.org/10.2298/FUEE2604723R)
+  2026, 39(4), 723–765. [Article page](https://casopisi.junis.ni.ac.rs/index.php/FUElectEnerg/article/view/14966)
 
 ## Citing
 
