@@ -59,9 +59,15 @@ python -B examples/tsp-replay/show_decision.py RR-1-2000 1851   # one decision, 
 
 ### Preprints
 
+The versions to which the repositories refer.
+
 - Škarić, M.; Ivanović, A.; Radenković, M.; Prokhorov, S.; Labus, A.; Radenković, B.
   *A Calculus of Execution for Interacting Binary Relations*. Preprint, version 7, Zenodo, 2026.
   [10.5281/zenodo.25579819](https://doi.org/10.5281/zenodo.25579819)
+- Radenković, M.; Prokhorov, S.; Labus, A.; Radenković, B.
+  *Observable, Governable, Cooperative: A Taxonomy of Heuristic Knowledge in the OEE Calculus*.
+  Preprint, version of 16 December 2026, Zenodo, 2026.
+  [10.5281/zenodo.25294589](https://doi.org/10.5281/zenodo.25294589)
 
 ## Citing
 
