@@ -10,6 +10,9 @@ is appended to a single record. Any result can therefore be replayed and checked
 |---|---|---|
 | [**ZTES Minimal**](https://github.com/ztes-team/ztes-minimal) | The Zero Tier Execution Substrate. It executes OEE systems, records every admitted event and replays the record to verify it. Supports governed rule changes at run time and concurrent and distributed execution (Redis). | [10.5281/zenodo.24416119](https://doi.org/10.5281/zenodo.24416119) |
 | [**OEE Heuristic Agents**](https://github.com/ztes-team/oee-heuristic-agents) | Adaptive and cooperative heuristic search on ZTES: VNS on the travelling salesman problem, time windows, SAT with clause learning and symmetry. Prespecified experiments with deterministic replay and counterfactual tests of individual decisions. | [10.5281/zenodo.24416246](https://doi.org/10.5281/zenodo.24416246) |
+| [**OEE History and Creation**](https://github.com/ztes-team/oee-history-creation) | Seobe, the executable instance of *An Ontology of History and Creation for Evolutionary AI Systems*: learners that agree on every test while the record shows which was installed, a criterion transformed under evolutive consensus, and the patterns of migration, the circle dance and Aspasia's quadrangle with their registered studies. Formerly `seobe`. | — |
+
+`ztes-minimal` is the substrate; every application of the calculus is named `oee-<domain>`.
 
 ## Try it
 
@@ -45,13 +48,20 @@ python -B examples/tsp-replay/show_decision.py RR-1-2000 1851   # one decision, 
   Evolutive consensus for agentic AI: OEE incompleteness of external guardrails and the execution
   calculus for safe evolutive agents. *Facta Universitatis, Series: Electronics and Energetics*
   2026, 39(4), 723–765. [Article page](https://casopisi.junis.ni.ac.rs/index.php/FUElectEnerg/article/view/14966)
+- Radenković, M.; Labus, A.; Prokhorov, S.; Radenković, B.
+  The Being of Evolutive AI: Discrete Execution and Continuous Perception in OEE Space. *EnT 2026*,
+  IEEE, 2026. [10.1109/EnT71019.2026.11736265](https://doi.org/10.1109/EnT71019.2026.11736265)
 
 ## Citing
 
 Each repository has a `CITATION.cff` file; GitHub's **Cite this repository** button gives the
 reference in APA and BibTeX. Please cite the paper together with the software version you used.
 
-## Authors of the software
+## Team
+
+The software and its documentation are the work of the ZTES team. Parts of them were prepared with
+the help of AI assistants (Claude, ChatGPT); the team reviewed every proposal before accepting it.
+The team brings together the co-authors of our papers:
 
 - Milan Škarić, Enon Solutions, Belgrade
 - Aleksandar Ivanović, Enon Solutions, Belgrade
@@ -59,5 +69,6 @@ reference in APA and BibTeX. Please cite the paper together with the software ve
 - Sergei Prokhorov, S.I. Vavilov Institute for the History of Science and Technology, Russian Academy of Sciences, Moscow, [ORCID 0000-0002-1874-8602](https://orcid.org/0000-0002-1874-8602)
 - Aleksandra Labus, University of Belgrade, Faculty of Organizational Sciences, [ORCID 0000-0002-7716-5845](https://orcid.org/0000-0002-7716-5845)
 - Božidar Radenković, University of Belgrade, Faculty of Organizational Sciences, [ORCID 0000-0003-2111-7788](https://orcid.org/0000-0003-2111-7788)
+- Marta Magovčević, University of Belgrade, Faculty of Organizational Sciences
 
 Code is released under the MIT license; records, results and documentation under CC BY 4.0.
