@@ -34,24 +34,34 @@ python -m ztes run examples/vns                                 # cooperative VN
 python -B examples/tsp-replay/show_decision.py RR-1-2000 1851   # one decision, four counterfactual worlds
 ```
 
-## Papers
+## Publications
 
-- Škarić, M.; Ivanović, A.; Radenković, M.; Prokhorov, S.; Labus, A.; Radenković, B.
-  *A Calculus of Execution for Interacting Binary Relations*. Preprint, Zenodo, 2026.
-  [10.5281/zenodo.20474341](https://doi.org/10.5281/zenodo.20474341)
-- Radenković, M.; Prokhorov, S.; Labus, A.; Radenković, B.
-  *Observable, Governable, Cooperative: A Taxonomy of Heuristic Knowledge in the OEE Calculus*.
-  Preprint, Zenodo, 2026. [10.5281/zenodo.25294588](https://doi.org/10.5281/zenodo.25294588)
+### Journal articles
+
 - Ivanović, A.; Radenković, M.; Prokhorov, S.; Labus, A.; Radenković, B.
   Zero Tier Execution Substrate for Evolutionary Software Systems. *Systems* 2026, 14, 547.
   [10.3390/systems14050547](https://doi.org/10.3390/systems14050547)
 - Radenković, M.; Radosavljević, N.; Labus, A.; Prokhorov, S.; Radenković, B.
   Evolutive consensus for agentic AI: OEE incompleteness of external guardrails and the execution
   calculus for safe evolutive agents. *Facta Universitatis, Series: Electronics and Energetics*
-  2026, 39(4), 723–765. [Article page](https://casopisi.junis.ni.ac.rs/index.php/FUElectEnerg/article/view/14966)
+  2026, 39(4), 723–765. [10.2298/FUEE2604723R](https://doi.org/10.2298/FUEE2604723R)
+
+### Conference papers
+
 - Radenković, M.; Labus, A.; Prokhorov, S.; Radenković, B.
-  The Being of Evolutive AI: Discrete Execution and Continuous Perception in OEE Space. *EnT 2026*,
-  IEEE, 2026. [10.1109/EnT71019.2026.11736265](https://doi.org/10.1109/EnT71019.2026.11736265)
+  The Being of Evolutive AI: Discrete Execution and Continuous Perception in OEE Space.
+  *7th International Workshop Engineering Technologies and Computer Science (EnT 2026)*, IEEE, 2026.
+  [10.1109/EnT71019.2026.11736265](https://doi.org/10.1109/EnT71019.2026.11736265)
+- Ivanović, A.; Škarić, M.
+  Explaining the Decision, Not the Model: Causal-History Explanation as a Property of the Execution
+  Substrate. *7th International Workshop Engineering Technologies and Computer Science (EnT 2026)*,
+  IEEE, 2026.
+
+### Preprints
+
+- Škarić, M.; Ivanović, A.; Radenković, M.; Prokhorov, S.; Labus, A.; Radenković, B.
+  *A Calculus of Execution for Interacting Binary Relations*. Preprint, version 7, Zenodo, 2026.
+  [10.5281/zenodo.25579819](https://doi.org/10.5281/zenodo.25579819)
 
 ## Citing
 
@@ -62,15 +72,15 @@ reference in APA and BibTeX. Please cite the paper together with the software ve
 
 The software and its documentation are the work of the ZTES team. Parts of them were prepared with
 the help of AI assistants (Claude, ChatGPT); the team reviewed every proposal before accepting it.
-The team brings together the co-authors of our papers:
+The team brings together the co-authors of our papers (in the alphabetical order of surnames):
 
-- Milan Škarić, Enon Solutions, Belgrade
 - Aleksandar Ivanović, Enon Solutions, Belgrade
-- Miloš Radenković, School of Computing, Union University, Belgrade, [ORCID 0000-0002-1708-9799](https://orcid.org/0000-0002-1708-9799)
-- Sergei Prokhorov, S.I. Vavilov Institute for the History of Science and Technology, Russian Academy of Sciences, Moscow, [ORCID 0000-0002-1874-8602](https://orcid.org/0000-0002-1874-8602)
 - Aleksandra Labus, University of Belgrade, Faculty of Organizational Sciences, [ORCID 0000-0002-7716-5845](https://orcid.org/0000-0002-7716-5845)
-- Božidar Radenković, University of Belgrade, Faculty of Organizational Sciences, [ORCID 0000-0003-2111-7788](https://orcid.org/0000-0003-2111-7788)
-- Lazar Marković, University of Belgrade, Faculty of Organizational Sciences
 - Marta Magovčević, University of Belgrade, Faculty of Organizational Sciences
+- Lazar Marković, University of Belgrade, Faculty of Organizational Sciences
+- Sergei Prokhorov, S.I. Vavilov Institute for the History of Science and Technology, Russian Academy of Sciences, Moscow, [ORCID 0000-0002-1874-8602](https://orcid.org/0000-0002-1874-8602)
+- Božidar Radenković, University of Belgrade, Faculty of Organizational Sciences, [ORCID 0000-0003-2111-7788](https://orcid.org/0000-0003-2111-7788)
+- Miloš Radenković, School of Computing, Union University, Belgrade, [ORCID 0000-0002-1708-9799](https://orcid.org/0000-0002-1708-9799)
+- Milan Škarić, Enon Solutions, Belgrade
 
 Code is released under the MIT license; records, results and documentation under CC BY 4.0.
